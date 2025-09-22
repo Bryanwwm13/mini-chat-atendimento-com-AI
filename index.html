@@ -1,56 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Mini Chat de Atendimento com IA - Bryan</title>
-  <!-- Link para o CSS principal -->
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Chat com AI</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!--
-    Estrutura do HTML:
-    - container: centraliza tudo na tela
-    - chat-window: área que contém mensagens e formulário
-    - messages: onde as mensagens (usuário e assistente) aparecem
-    - form: input + botão para enviar mensagem
-  -->
-  <div class="container">
-    <header class="header">
-      <h1>Mini Chat de Atendimento com IA</h1>
-      <p class="subtitle">Projeto de portfólio — Bryan Willian</p>
-    </header>
+    <!-- Container principal do chat -->
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Atendimento Virtual</h2>
+        </div>
 
-    <main class="chat-window" id="chatWindow" aria-live="polite">
-      <div id="messages" class="messages">
-        <!-- Mensagens serão inseridas aqui pelo JavaScript -->
-        <div class="msg system">Bem-vindo! Pergunte algo sobre nossos serviços ou diga 'ajuda'.</div>
-      </div>
-      <!--
-        Formulário simples para enviar mensagens.
-        Usamos "onsubmit" no JS para prevenir comportamento padrão.
-      -->
-      <form id="chatForm" class="chat-form" autocomplete="off">
-        <input id="inputMessage" type="text" placeholder="Digite sua mensagem..." aria-label="Mensagem" required />
-        <button type="submit" id="sendBtn">Enviar</button>
-      </form>
-      <!-- Botões extras: alternar modo IA real / mock, e limpar chat -->
-      <div class="controls">
-        <label class="switch">
-          <input type="checkbox" id="modeToggle" checked>
-          <span class="slider"></span>
-        </label>
-        <span class="mode-label" id="modeLabel">Modo: Mock IA (sem API)</span>
-        <button id="clearBtn" class="clear">Limpar</button>
-      </div>
-    </main>
+        <!-- Área de exibição das mensagens -->
+        <div class="chat-box" id="chat-box"></div>
 
-    <footer class="footer">
-      <small>Projeto para portfólio • Coloque o link do seu GitHub no README</small>
-    </footer>
-  </div>
+        <!-- Campo de entrada de mensagem -->
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Digite sua mensagem..." />
+            <button id="send-btn">Enviar</button>
+        </div>
+    </div>
 
-  <!-- Script principal do chat (comentado e explicado) -->
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

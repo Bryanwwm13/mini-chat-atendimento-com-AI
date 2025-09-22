@@ -1,62 +1,57 @@
-# 💬 Mini Chat de Atendimento com IA  
+# 💬 Mini Chat de Atendimento com IA
 
-Um projeto simples de **chat de atendimento com IA**, desenvolvido como portfólio.  
-Demonstra habilidades em:  
-- **HTML / CSS / JavaScript**  
-- **Lógica de front-end**  
-- **Integração com APIs de IA** (ex.: OpenAI)  
+Um projeto simples e funcional de **chat de atendimento simulado com IA**, desenvolvido para portfólio.  
+O objetivo é demonstrar habilidades em front-end, lógica de programação e interação dinâmica com o usuário.
 
 ---
 
-## 📸 Prévia do Projeto  
+## 🚀 Tecnologias Utilizadas
+
+- **HTML5** → Estrutura da interface
+- **CSS3** → Estilização responsiva e layout moderno
+- **JavaScript (ES6)** → Lógica do chat e simulação de respostas automáticas
+
+---
+
+## 📸 Prévia do Projeto
 
 ![Preview do Chat](screenshot.png)  
-*Exemplo da interface do chat em execução (modo mock).*  
+*Exemplo da interface do chat em execução.*
 
 ---
 
-## 📂 Estrutura do Projeto  
+## 📂 Estrutura do Projeto
 
-- `index.html` → Interface do chat  
-- `style.css` → Estilos e layout  
-- `script.js` → Lógica do chat (comentado passo a passo)  
-- `.gitignore`, `LICENSE` → Arquivos auxiliares  
-
----
-
-## ⚙️ Funcionalidades  
-
-✅ **Modo Mock (padrão)** – responde com base em palavras-chave locais (funciona offline).  
-✅ **Modo API (opcional)** – integração com backend que consome a **OpenAI API** (comentado no `script.js`).  
-✅ **Extras** – limpar histórico, scroll automático, acessibilidade básica (`aria-live`).  
+- `index.html` → Estrutura da interface do chat  
+- `style.css` → Estilos visuais e responsividade  
+- `script.js` → Lógica de funcionamento e respostas automáticas  
+- `screenshot.png` → Prévia do projeto  
 
 ---
 
-## 🚀 Como Rodar Localmente  
+## ▶️ Como Executar
 
-1. Clone o repositório:  
+1. Baixe ou clone este repositório:  
    ```bash
-   git clone https://github.com/SEU_USUARIO/seu-repo.git
-   cd seu-repo
+   git clone https://github.com/seu-usuario/mini-chat-atendimento-com-AI.git
    ```
 
-2. Abra o arquivo `index.html` no navegador (modo mock já funciona offline).  
+2. Abra o arquivo `index.html` em qualquer navegador moderno.
 
-3. (Opcional) Para ativar o modo API:  
-   - Crie um backend que consuma a API da OpenAI.  
-   - Substitua os trechos comentados no `script.js` para chamar o backend.  
+Pronto! O chat já estará em funcionamento no seu computador.
 
 ---
 
-## 📌 Melhorias Futuras  
+## 💡 Possíveis Melhorias Futuras
 
-- Interface mais moderna com **Tailwind/Bootstrap**  
-- Histórico persistente com **localStorage** ou banco de dados  
-- Suporte a múltiplos usuários  
+- Integração real com uma **API de IA** (ex.: OpenAI, Gemini, etc.)  
+- Histórico de conversas salvo em **LocalStorage**  
+- Modo escuro (Dark Mode)  
+- Deploy em plataformas como **Vercel** ou **Netlify**  
 
 ---
 
-## 🧑‍💻 Autor  
+## 📌 Objetivo do Projeto
 
-**Bryan Willian**  
-[LinkedIn](https://www.linkedin.com) | [GitHub](https://github.com)  
+Este projeto foi desenvolvido exclusivamente para **portfólio**, destacando boas práticas de organização, comentários claros no código e experiência de usuário.
+
