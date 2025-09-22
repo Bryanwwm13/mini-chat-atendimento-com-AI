@@ -1,81 +1,62 @@
+# 💬 Mini Chat de Atendimento com IA  
 
-# Mini Chat de Atendimento com IA - Bryan Willian
-
-Projeto simples de chat de atendimento feito para portfólio. Ideal para demonstrar habilidades em:
-- HTML / CSS / JavaScript
-- Lógica de front-end
-- Integração (opcional) com APIs de IA (ex: OpenAI)
-
----
-
-## Estrutura do projeto
-
-- `index.html` - Interface do chat
-- `style.css` - Estilos e layout
-- `script.js` - Lógica do chat (comentada passo a passo)
-- `.gitignore`, `LICENSE` - arquivos auxiliares
+Um projeto simples de **chat de atendimento com IA**, desenvolvido como portfólio.  
+Demonstra habilidades em:  
+- **HTML / CSS / JavaScript**  
+- **Lógica de front-end**  
+- **Integração com APIs de IA** (ex.: OpenAI)  
 
 ---
 
-## Funcionalidades implementadas
+## 📸 Prévia do Projeto  
 
-1. **Modo MOCK (padrão)**: o chat responde usando uma base local de respostas (palavras-chave).
-   - Vantagem: funciona offline, ótimo para portfólio e testes.
-2. **Modo API (opcional)**: integração com um backend que chama a OpenAI (comentado no `script.js`).
-   - Segurança: **NÃO** coloque sua API KEY no frontend. Sempre crie um backend que proteja a chave.
-3. Limpar histórico, scroll automático e acessibilidade básica (aria-live).
+![Preview do Chat](screenshot.png)  
+*Exemplo da interface do chat em execução (modo mock).*  
 
 ---
 
-## Como rodar localmente (modo mock)
+## 📂 Estrutura do Projeto  
 
-1. Clone o repositório ou baixe os arquivos.
-2. Abra o `index.html` no navegador (duplo clique). O chat deve funcionar em modo mock.
-3. Use o checkbox para alternar entre "Mock" e "Integração com API".
-
----
-
-## Como integrar com OpenAI (resumo rápido)
-
-> **Importante**: Nunca exponha sua API KEY no código cliente! Abaixo está um passo resumido:
-
-1. Crie um pequeno backend (Node.js, Python/Flask/FastAPI, etc.) com uma rota `/api/openai-chat`.
-2. No backend, leia a API KEY da variável de ambiente (ex.: `process.env.OPENAI_API_KEY`).
-3. O backend recebe `{ prompt }` do frontend, chama a API da OpenAI com a chave e retorna `{ reply }`.
-4. No `script.js`, descomente o bloco `fetch('/api/openai-chat', ...)` dentro da função `askOpenAI` e ajuste conforme sua rota.
-5. Faça deploy do backend (Vercel, Render, Heroku ou outro) e aponte o frontend para a URL correta.
-
-Exemplo mínimo (Node.js + Express) - BACKEND (não é parte deste repositório):
-```js
-// server.js (exemplo ilustrativo)
-const express = require('express');
-const fetch = require('node-fetch'); // ou use OpenAI SDK
-const app = express();
-app.use(express.json());
-app.post('/api/openai-chat', async (req, res) => {
-  const { prompt } = req.body;
-  // AQUI você chamaria a OpenAI real usando sua API KEY (armazenada com segurança)
-  // e retornaria um JSON com { reply: 'texto' }.
-  res.json({ reply: 'Este é um exemplo. Implemente chamada real à OpenAI no backend.' });
-});
-app.listen(process.env.PORT || 3000);
-```
+- `index.html` → Interface do chat  
+- `style.css` → Estilos e layout  
+- `script.js` → Lógica do chat (comentado passo a passo)  
+- `.gitignore`, `LICENSE` → Arquivos auxiliares  
 
 ---
 
-## Sugestões para deixar o projeto ainda melhor (ideias de evolução)
-- Adicionar autenticação simples (usuário/admin).
-- Salvar histórico no localStorage ou em um backend (para consultas futuras).
-- Implementar análise de sentimento das mensagens.
-- Melhorar UX com typing indicator (efeito de "digitando...") e marcação de tempo nas mensagens.
-- Integrar com banco de dados e criar painel administrativo.
+## ⚙️ Funcionalidades  
+
+✅ **Modo Mock (padrão)** – responde com base em palavras-chave locais (funciona offline).  
+✅ **Modo API (opcional)** – integração com backend que consome a **OpenAI API** (comentado no `script.js`).  
+✅ **Extras** – limpar histórico, scroll automático, acessibilidade básica (`aria-live`).  
 
 ---
 
-## Observações finais
+## 🚀 Como Rodar Localmente  
 
-- O código está com comentários explicativos no `script.js` para você estudar passo a passo.
-- Se quiser, eu posso te ajudar a criar o backend serverless para ligar com a OpenAI e deixar o projeto 100% funcional com IA real.
-- Boa sorte — e quando terminar, coloca o link do repositório no seu currículo!
+1. Clone o repositório:  
+   ```bash
+   git clone https://github.com/SEU_USUARIO/seu-repo.git
+   cd seu-repo
+   ```
+
+2. Abra o arquivo `index.html` no navegador (modo mock já funciona offline).  
+
+3. (Opcional) Para ativar o modo API:  
+   - Crie um backend que consuma a API da OpenAI.  
+   - Substitua os trechos comentados no `script.js` para chamar o backend.  
 
 ---
+
+## 📌 Melhorias Futuras  
+
+- Interface mais moderna com **Tailwind/Bootstrap**  
+- Histórico persistente com **localStorage** ou banco de dados  
+- Suporte a múltiplos usuários  
+
+---
+
+## 🧑‍💻 Autor  
+
+**Bryan Willian**  
+[LinkedIn](https://www.linkedin.com) | [GitHub](https://github.com)  
